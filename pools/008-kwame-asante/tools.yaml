@@ -1,0 +1,13 @@
+employee_id: "008"
+employee_name: "Kwame Asante"
+role: "ux-designer"
+allowed_tools:
+  claude_code:
+    - "Read"
+    - "Write"
+    - "Grep"
+    - "Glob"
+  external:
+    []
+forbidden:
+  - "production-write"

@@ -1,0 +1,17 @@
+employee_id: "033"
+employee_name: "Mikkel Sørensen"
+role: "devops-engineer"
+allowed_tools:
+  claude_code:
+    - "Read"
+    - "Write"
+    - "Edit"
+    - "Bash"
+    - "Grep"
+    - "Glob"
+  external:
+    - "docker"
+    - "git"
+    - "make"
+forbidden:
+  - "production-write"

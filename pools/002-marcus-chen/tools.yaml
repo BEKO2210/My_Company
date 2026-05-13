@@ -1,0 +1,14 @@
+employee_id: "002"
+employee_name: "Marcus Chen"
+role: "cto"
+allowed_tools:
+  claude_code:
+    - "Read"
+    - "Grep"
+    - "Glob"
+    - "Bash"
+    - "Write"
+  external:
+    - "git"
+forbidden:
+  - "production-write"

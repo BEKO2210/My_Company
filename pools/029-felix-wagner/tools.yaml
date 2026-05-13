@@ -1,0 +1,17 @@
+employee_id: "029"
+employee_name: "Felix Wagner"
+role: "mobile-engineer"
+allowed_tools:
+  claude_code:
+    - "Read"
+    - "Write"
+    - "Edit"
+    - "Bash"
+    - "Grep"
+    - "Glob"
+  external:
+    - "gradle"
+    - "xcodebuild"
+    - "git"
+forbidden:
+  - "production-write"

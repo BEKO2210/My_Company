@@ -1,0 +1,24 @@
+employee_id: "030"
+employee_name: "Naledi Dlamini"
+base_personality:
+  thoroughness: 4
+  skepticism: 3
+  warmth: 4
+  speed: 4
+  assertiveness: 3
+
+current_deltas:
+  thoroughness: 0
+  skepticism: 0
+  warmth: 0
+  speed: 0
+  assertiveness: 0
+
+effective_personality:
+  thoroughness: 4
+  skepticism: 3
+  warmth: 4
+  speed: 4
+  assertiveness: 3
+
+history: []
