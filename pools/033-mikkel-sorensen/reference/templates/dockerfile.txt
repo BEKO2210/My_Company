@@ -1,0 +1,3 @@
+// templates · dockerfile (template)
+// Reference seed for the devops-engineer role. Customer-editable.
+// TODO: replace with a vetted snippet during early sprints.

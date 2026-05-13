@@ -1,0 +1,19 @@
+employee_id: "024"
+employee_name: "Tomás Hernández"
+role: "backend-engineer"
+allowed_tools:
+  claude_code:
+    - "Read"
+    - "Write"
+    - "Edit"
+    - "Bash"
+    - "Grep"
+    - "Glob"
+  external:
+    - "npm"
+    - "git"
+    - "go"
+    - "python"
+    - "pytest"
+forbidden:
+  - "production-write"

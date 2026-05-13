@@ -1,0 +1,18 @@
+employee_id: "012"
+employee_name: "Yuki Tanaka"
+role: "frontend-engineer"
+allowed_tools:
+  claude_code:
+    - "Read"
+    - "Write"
+    - "Edit"
+    - "Bash"
+    - "Grep"
+    - "Glob"
+  external:
+    - "npm"
+    - "git"
+    - "vitest"
+    - "playwright"
+forbidden:
+  - "production-write"

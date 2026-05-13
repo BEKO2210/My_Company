@@ -1,0 +1,24 @@
+firm:
+  name: "Atlas & Sons"
+  slogan: "Engineering excellence, delivered."
+  founded: "2026-05-13"
+  internal_language: "en"
+  slug: "atlas-and-sons"
+
+customer:
+  name: "Belkis Aslani"
+  email: "belkis.aslani@gmail.com"
+  salutation: "Sehr geehrter Herr Aslani"
+  preferred_language: "de"
+
+operating_policy:
+  max_parallel_tickets: 3
+  pacing: "adaptive"
+  audit_level: "forensic"
+  multi_pass_reviews: true
+  sprint_phases: ["Discovery","Design","Build","Harden","Release"]
+
+bootstrap:
+  version: "2.0.0"
+  completed_at: "2026-05-13T09:00:00Z"
+  by: "claude-code-bootstrap-wizard"
